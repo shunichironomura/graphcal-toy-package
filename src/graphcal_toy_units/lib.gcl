@@ -1,0 +1,2 @@
+pub const node one: Dimensionless = 1.0;
+pub const node scale_factor: Dimensionless = 2.5;
